@@ -4,7 +4,8 @@
 This is a little project where we experiment with the power of the cloud services using Amazon Web Services suchs as SQS, EC2 and S3.
 
 ### _So what are we going to do?_
-**Use-Case:**
+**Use-Case:** 
+
 1. User starts the application and supplies as input a file with tweets, an integer n stating how many tweets/messages per worker, and an optional argument terminate, if received the local application sends a terminate message to the Manager.
 2. User gets back an html file containing the tweets with their sentiment and the extracted entities.
 
