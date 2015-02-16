@@ -10,4 +10,6 @@ We need the following libraries for this task:
 * [stanford-corenlp-3.3.0-models.jar](http://repo1.maven.org/maven2/edu/stanford/nlp/stanford-corenlp/3.3.0/stanford-corenlp-3.3.0-models.jar)
 * [jollyday-0.4.7.jar](http://garr.dl.sourceforge.net/project/jollyday/releases/0.4.7/jollyday-0.4.7.jar%7C)
 
-Download them and add them to your build path, but do not add them to your jar file when exporting your project.
+
+### The code
+Take a look at the worker's code to see how we use the library in order to make the Sentiment Analysis and Entity Extraction
