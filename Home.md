@@ -6,9 +6,9 @@ This is a little project where we experiment with the power of the cloud service
 ### _So what are we going to do?_
 The basic of the project are this: 
 * We upload a file full of tweets to S3. 
-* A server instance in EC2 will download the file and extract each tweet to send it to some "workers" that will analyze the tweets and send a response with the help of the SQS services. 
+* A server instance in EC2 will download the file and extract each tweet to send it to some "workers" that will analyze the tweets (sentiment analysis and entity extraction) and send a response with the help of the SQS services. 
 * When all the tweets from a file are processed, the server builds an HTML file summary and sends the file to the user. 
-* For the full details keep reading.
+* For the full read: [System Architecture](https://github.com/dvainrub/AWSProject/wiki/System-Architecture).
 
 ### _Goals of the project:_
 * Step by Step guide for creating you first AWS account, install the plugins adn manage your credentials
