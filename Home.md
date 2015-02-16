@@ -15,7 +15,7 @@ The basic of the project are this:
 * Learn how to create and manage EC2 instances
 * Learn how to use S3 services for storage and SQS for message-passing
 * Of course all we be explained and with java examples
-* How to manage your credentials, automatically create more instances, run scripts on newly created instances, and some other cool stuff
+* How to manage your credentials, scale your app, run scripts on newly created instances, and some other cool stuff
 
 
 ### _Why?_
