@@ -25,5 +25,3 @@ This is a little project where we experiment with the power of the cloud service
 
 ### _Why?_
 1. This is an assignment given in the elective course "Distributed Systems" from Ben Gurion Univeristy, you can see the full description here: http://www.cs.bgu.ac.il/~dsps151/Assignments/Assignment_1
-
-## _Index:_
