@@ -24,6 +24,6 @@ First let's answer the how:
 What's inside each jar?
 For simplicity I'll just tell you what isn't there, in other words, what are the files you should delete from each jar:
 For every jar remove the 4 stanford libraries (ejml, jollyday, stanford, standford-core)
-* **LocalApplication.jar** LocalApplicationsDataStructure.java, Manager.java, Worker.java
-* **Manager.jar** Worker.java, LocalApplication.java, textToHtml.java
-* **Worker.jar** LocalApplicationsDataStructure.java, Manager.java, LocalApplication.java, textToHtml.java
+* **LocalApplication.jar** LocalApplicationsDataStructure.java, Manager.java, Worker.java, worker.txt
+* **Manager.jar** Worker.java, LocalApplication.java, textToHtml.java, managerscript.txt
+* **Worker.jar** LocalApplicationsDataStructure.java, Manager.java, LocalApplication.java, textToHtml.java, managerscript.txt, worker.txt
