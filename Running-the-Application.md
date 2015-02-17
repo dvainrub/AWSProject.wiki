@@ -1,10 +1,6 @@
 # Running the Application
 The application should be run as follows:
-> java -jar yourjar.jar inputFileName outputFileName n
-
-or, if you want to terminate the manager:
-> java  -jar yourjar.jar inputFileName outputFileName n terminate
-
+> java -jar yourjar.jar inputFileName outputFileName n [terminate]
 
 The worker should run as follows:
 
@@ -13,9 +9,15 @@ The worker should run as follows:
 where:
 
 * _yourjar.jar_ is the name of the jar file containing your code (do not include the libraries in it when you create it).
-* _inputFileName_ is the name of the input file.
-* _outputFileName_ is the name of the output file.
+* _inputFileName_ is the name of the input file (file with a tweet in every line).
+* _outputFileName_ is the name of the output file (html with the processed tweet in every line).
 * _n_ is: workers - files ratio (how many tweets per worker).
+* _terminate_: (optional) if you want to terminate the manager
+
+
+**Example**:
+* Download the local application to your directory: https://s3.amazonaws.com/applicationcode-ds-151-elidor/localapp.jar
+*  -Run the following command: java -jar localapp.jar inputFileName outputFileName n [terminate]
 
 ### Input:
 Each line in the input file contains a tweet extracted from twitter.
