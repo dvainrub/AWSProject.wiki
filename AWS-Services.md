@@ -1,4 +1,3 @@
-# AWS Services
 Let's take a look at wich services we are using and how is the communication process in each of them + how to change this in the code:
 
 _**NOTE: All the services are being created in N. Virginia so make sure you are looking at this section in you AWS Console**_
