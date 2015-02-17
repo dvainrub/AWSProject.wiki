@@ -1,4 +1,3 @@
-# Running the Application
 The application should be run as follows:
 > java -jar yourjar.jar inputFileName outputFileName n [terminate]
 
