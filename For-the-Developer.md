@@ -1,8 +1,5 @@
 Step by step on how to keep, change and update the code and files:
 
-### Whats is the staticVars file?
-here you can see all the buckets's names, instance key name, delimeters, etc. Feel free to change them for anything you want
-
 ### Changing the code of _LocalApplication/Manager/Worker_:
 Everytime you change the LocalApplication.java, Manager.java or Worker.java files you should upload the jar of the file changed (What's inside each jar? Keep reading) to the bucket you decided (in my case "applicationcode-ds-151-elidor") and make them public(!)
 
