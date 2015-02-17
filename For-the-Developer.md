@@ -11,7 +11,8 @@ Everytime you change these files, you have to upload the jar of **all** the file
 * If you change textToHtml.java just upload the jar of the localApplication again.
 
 ### Changing the scripts
-You can change mangerscript.txt or workerscript.txt, just make sure you uptade the jar of the file changed
+* If you change mangerscript.txt, update localApplication.jar
+* If you change workerscript.txt, uptade Manager.jar
 
 ### What's inside each jar and how to create them?
 First let's answer the how:
