@@ -1,4 +1,3 @@
-# System Architecture
 Lets take a look at the system architecture. Wich instances are we going to create and how is the whole process, first with a summary and then in detaills for every part of our system:
 
 ## Summary
