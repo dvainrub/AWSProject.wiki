@@ -28,6 +28,36 @@ In case you prefer to hard-code (it's unsafe!) the credentials you can instead u
 Those name are defined in the _staticsVar.java_ file, feel free to change them as you want:
 * **INPUT_BUCKET_NAME = "input-bucket-ds-151-elidor"**; Each localApplication uploads the input file to this bucket, and the manager then downloads and deletes it.
 * **OUTPUT_BUCKET_NAME = "output-bucket-ds-151-elidor"**; The manager uploads to this bucket every file after it was proccesed with the name of the localApplication it corresponds, the corresponding localApp downloads its file from here.
+* **APPLICATION_CODE_BUCKET_NAME = "applicationcode-ds-151-elidor"** Bucket with all the jars and scripts
+You should change the policy of the bucket so all items in it are public if you want to simplify your work! example:
+
+`  {`
+
+`  "Id": "Policy1424209498483",`
+
+`   "Statement": [`
+
+`     {`
+
+`       "Sid": "Stmt1424209492671",`
+
+`       "Action": [`
+
+`         "s3:GetObject"`
+
+`      ],`
+
+`       "Effect": "Allow",`
+
+`       "Resource": "arn:aws:s3:::applicationcode-ds-151-elidor/*",`
+
+`       "Principal": "*"`
+
+`     }`
+
+`   ]`
+
+` }`
 
 ### SQS Queue
 Those name are defined in the _staticsVar.java_ file, feel free to change them as you want:
