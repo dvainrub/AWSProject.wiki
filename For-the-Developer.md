@@ -1,4 +1,3 @@
-# For the Developer
 Step by step on how to keep, change and update the code and files:
 
 ### Whats is the staticVars file?
