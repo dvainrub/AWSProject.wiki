@@ -18,9 +18,24 @@ Those are going to be neccesary for working with AWS and will be called every ti
 In case you prefer to hard-code (it's unsafe!) the credentials you can instead use:
 `BasicAWSCredentials credentials = new BasicAWSCredentials("AAAAA4AAAAAAAAAA", "hOf4basdawQQsdaxdas5asd7cas");`
 
-### EC2 instances
+### Instance Key
+* **INSTANCE_KEY_NAME = "first_instance_ds"**; This is the key name of the .pem file that contains identifiers to access the instances on aws. 
 
+### EC2 instances
+* 1 Manager (in my case: _imageid: ami-b66ed3de, type: small_)
+* Some workers (in my case: _imageid: ami-b66ed3de, type: small_)
 
 ### S3 Storage
+Those name are defined in the _staticsVar.java_ file, feel free to change them as you want:
+* **INPUT_BUCKET_NAME = "input-bucket-ds-151-elidor"**; Each localApplication uploads the input file to this bucket, and the manager then downloads and deletes it.
+* **OUTPUT_BUCKET_NAME = "output-bucket-ds-151-elidor"**; The manager uploads to this bucket every file after it was proccesed with the name of the localApplication it corresponds, the corresponding localApp downloads its file from here.
 
 ### SQS Queue
+Those name are defined in the _staticsVar.java_ file, feel free to change them as you want:
+
+* **URL_INPUT_QUEUE_NAME = "urlInputQueue"**; Every local application sends to this queue the S3 URL where the inputfile resides.
+* **URL_OUTPUT_QUEUE_NAME = "urlOutputQueue"**; The manager sends here two type of messages:
+    * URL of the outputfile uploaded to S3
+    * a TERMINATE message (the local application that sent a "termiante" order is waiting for this message in order to terminate the manager, this is sent by the manager after all the tweets had been processed)
+* **RAW_TWEETS_QUEUE_NAME = "rawTweetsQueue"**; The manager reads every tweet from an input file and sends each as a message to this queue, the workers read from here.
+* **PROCESSED_TWEETS_QUEUE_NAME = "processedTweetsQueue"**; After the worker processes the tweet, it sends to this queue the original tweet + the result. The manager takes the proccessed tweets from here.
