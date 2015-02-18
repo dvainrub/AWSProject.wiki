@@ -5,6 +5,7 @@ Let's say you are not sure if you instance was correctly initialized, want to ch
 
 1. Open the command line from the folder where your .pem file is (in my case: first_instance_ds.pem)
 
-2. `ssh -i <key-file> ec2-user@<instance-address or IP>` in my case `ssh -i first_instance_ds.pem ec2-user@54.86.11.176`
+2. Make your key private: `chmod 400 pem_file`
+3. `ssh -i <key-file> ec2-user@<instance-address or IP>` in my case `ssh -i first_instance_ds.pem ec2-user@54.86.11.176`
 
 ### 
