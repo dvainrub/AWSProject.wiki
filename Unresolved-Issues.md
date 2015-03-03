@@ -1,0 +1,3 @@
+1. The application isn't scalable. The manager keeps **in memory** a Data Structure for every local application that keeps track of all the processed tweets, therefore, if the amount of tweets auments significantly, the manager's memory wont be able to handle all of them. 
+
+   * **Solution** (not applied yet)**:** keep track of the processed tweets by saving them into a file in S3 insted of saving them in the RAM.
